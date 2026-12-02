@@ -1,0 +1,8 @@
+.venv/
+*.onnx
+*.onnx.json
+*.wav
+*.db
+audit.log
+.env
+
